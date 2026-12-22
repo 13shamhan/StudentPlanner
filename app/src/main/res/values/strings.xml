@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Student Planner</string>
+    <string name="home">Главная</string>
+    <string name="schedule">Расписание</string>
+    <string name="tasks">Задания</string>
+    <string name="statistics">Статистика</string>
+    <string name="settings">Настройки</string>
+    <string name="back">Назад</string>
+    <string name="lessons_today">Занятий сегодня</string>
+    <string name="active_tasks">Активных заданий</string>
+    <string name="schedule_today">Расписание на сегодня</string>
+    <string name="upcoming_tasks">Ближайшие задания</string>
+    <string name="no_lessons_today">На сегодня занятий нет</string>
+    <string name="no_lessons">В этот день занятий нет</string>
+    <string name="choose_day">День недели</string>
+    <string name="total_tasks">Всего заданий</string>
+    <string name="completed_tasks">Выполненные</string>
+    <string name="incomplete_tasks">Невыполненные</string>
+    <string name="overdue_tasks">Просроченные</string>
+    <string name="completion_progress">Прогресс выполнения</string>
+    <string name="progress_percent">%1$d%% выполнено</string>
+    <string name="statistics_empty">Статистика появится, когда будут добавлены задания.</string>
+    <string name="appearance">Внешний вид</string>
+    <string name="notifications">Уведомления</string>
+</resources>
+
+

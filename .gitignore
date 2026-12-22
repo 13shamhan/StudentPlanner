@@ -1,0 +1,46 @@
+# Local machine and IDE state
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.gradle-local/
+.externalNativeBuild/
+.cxx/
+captures/
+# Build output, diagnostics and temporary files
+**/build/
+*.log
+*.tmp
+*.temp
+*.bak
+*~
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+# Signing material and credentials (never publish)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+# Distribute APK through GitHub Releases, not source commits
+*.apk
+*.aab
+*.apks
+# Historical local work reports may contain machine paths
+/TASK_1_REPORT.md
+/TASK_2_REPORT.md
+/TASK_3_REPORT.md
+/TASK_4_REPORT.md
+/TASK_5_REPORT.md
+/TASK_6_1_AUDIT.md
+/TASK_6_2_REPORT.md
